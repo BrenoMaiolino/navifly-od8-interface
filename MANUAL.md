@@ -56,6 +56,8 @@ No macOS e no Linux, use `python3` no lugar de `python`.
 
 O programa confere se o rádio é compatível, monta a versão, compara tudo com o original e simula a gravação. Se algo não bater, ele para e não cria os arquivos.
 
+**Prefere escolher tudo em uma página?** Rode `python personalizador/servidor.py nordump.bin`, abra http://localhost:3091, monte do seu jeito e toque em **Salvar**. Os arquivos saem em `saida/`, com o nome que você der. Para fechar, volte ao terminal e aperte **Ctrl + C**.
+
 No fim, há duas pastas em `saida/volkswagen`: `1_TESTAR` e `2_INSTALAR`. Com tema, o nome da pasta leva os dois, como `saida/fiat_neon`.
 
 ## 4. Teste a gravação (no carro, 5 minutos)
@@ -74,7 +76,7 @@ O teste faz uma segunda cópia e grava em um pedaço vazio da memória. **Ele n�
 1. Apague do cartão `nordump.bin` e `copia2.bin`, que não cabem junto com a instalação. Tenha certeza de que o `nordump.bin` está guardado.
 2. Copie para o cartão os três arquivos de `2_INSTALAR`: `fabrica.bin`, `novo.bin` e `nordump.scr`.
 3. Ejete com segurança, coloque no rádio, ligue a chave e espere **10 minutos**.
-4. Desligue a chave e **tire o cartão antes de ligar de novo**.
+4. Desligue a chave e **tire o cartão com o rádio desligado, antes de ligar de novo**. É o passo que mais dá errado.
 5. Ligue. O menu novo deve aparecer.
 
 > [!IMPORTANT]
@@ -90,7 +92,7 @@ Coloque o mesmo cartão, ligue a chave, espere **10 minutos**, desligue e tire o
 
 1. Monte a outra versão a partir do **mesmo `nordump.bin` original**.
 2. No cartão, troque os três arquivos pelos da nova pasta `2_INSTALAR`.
-3. Apague `usado.txt` e `resultado.log` do cartão.
+3. Apague `usado.txt`, `resultado.log` e `volta.log` do cartão.
 4. Repita o passo 5.
 
 ## Se algo der errado
@@ -99,7 +101,7 @@ Coloque o mesmo cartão, ligue a chave, espere **10 minutos**, desligue e tire o
 |---|---|
 | Menu antigo depois de instalar | Leia `resultado.log` no cartão. O campo `error` diz o motivo |
 | Tela preta ou travada sem o cartão | Coloque o cartão da instalação e espere 10 minutos |
-| Voltou ao de fábrica sozinho | O rádio foi ligado de novo com o cartão dentro. Apague `usado.txt` e repita o passo 5 |
+| Voltou ao de fábrica sozinho | Se existe `volta.log`, o rádio foi ligado de novo com o cartão dentro. Apague `usado.txt` e repita o passo 5 |
 | "Este rádio tem outra versão de sistema" | Não é compatível. Não force |
 | Nem o cartão recupera | É preciso abrir o rádio e regravar o chip de memória com o `nordump.bin`, em uma assistência de eletrônica |
 

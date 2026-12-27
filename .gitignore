@@ -8,3 +8,8 @@ __pycache__/
 ._*
 .DS_Store
 .venv/
+*.vft
+*.tmp
+# modelos que voce salvar ficam so no seu computador
+personalizador/modelos/*
+!personalizador/modelos/Exemplo laranja.json

@@ -1,0 +1,36 @@
+{
+ "tema": "carro",
+ "letra": "original",
+ "relogio": "numeros",
+ "volume": "degraus",
+ "traco": "",
+ "h24": true,
+ "centro": "Clio Campus",
+ "marca": "renault",
+ "tamanho": 1,
+ "desenhos": {},
+ "nomes": {},
+ "destaque": null,
+ "radio": {
+  "nomes": true,
+  "estacoes": "numeros",
+  "regua": "",
+  "atras": "nada",
+  "logos": {}
+ },
+ "menu": "",
+ "telas": true,
+ "balanco": true,
+ "barra": "preto",
+ "versao": "",
+ "descanso": "",
+ "frase": "",
+ "trilho": "grossa",
+ "botoes": "cheio",
+ "numeros": "normal",
+ "cor": [
+  255,
+  104,
+  14
+ ]
+}

@@ -93,7 +93,7 @@ UNICO=f'''setenv error "arquivo de fabrica com defeito no cartao, nada foi grava
 				hash sha256 ${{buf}} {TAM:#x} lido
 				if test "${{lido}}" = "${{alvo}}"; then
 					if fatload mmc 0:1 ${{tmp}} usado.txt 0x1; then
-						echo voltando ao de fabrica
+						setenv reg volta.log
 					else
 						mw.b ${{tmp}} 0x31 0x1
 						if fatwrite mmc 0:1 ${{tmp}} usado.txt 0x1; then
@@ -105,7 +105,7 @@ UNICO=f'''setenv error "arquivo de fabrica com defeito no cartao, nada foi grava
 					'''+grava('${alvo}','${arq}').replace('\n','\n\t\t')+'''
 				fi
 			fi'''
-R['CARTAO_UNICO']=(COM.replace('@',UNICO).replace('ARQ','resultado').replace('result error etapa','modo result error etapa').replace('setenv etapa\n','setenv etapa\nsetenv modo\n',1),{'novo.bin':B[INI:FIM],'fabrica.bin':A[INI:FIM]})
+R['CARTAO_UNICO']=(COM.replace('@',UNICO).replace('ARQ.log','${reg}').replace('setenv result falhou','setenv result falhou\nsetenv reg resultado.log',1).replace('result error etapa','modo result error etapa').replace('setenv etapa\n','setenv etapa\nsetenv modo\n',1),{'novo.bin':B[INI:FIM],'fabrica.bin':A[INI:FIM]})
 # ---- simulador do pedaco da linguagem usado aqui
 class Sim:
     def __init__(s,flash,card,falha=None): s.f=bytearray(flash); s.c=dict(card); s.m=bytearray(0x4000000); s.e={}; s.falha=falha; s.w=[]; s.n=0
@@ -130,7 +130,7 @@ class Sim:
             d=s.c.get(a[4]); 
             if d is None: return False
             d=d[:I(a[5])]; s.m[M(a[3]):M(a[3])+len(d)]=d; return True
-        if a[0]=='fatwrite': s.c[a[4]]=bytes(s.m[M(a[3]):M(a[3])+I(a[5])]); return True
+        if a[0]=='fatwrite': s.u=a[4]; s.c[a[4]]=bytes(s.m[M(a[3]):M(a[3])+I(a[5])]); return True
         if a[:2]==['env','export']: t=''.join(f'{k}={s.e[k]}\n' for k in a[4:] if s.e.get(k)).encode()+b'\0'; s.m[M(a[3]):M(a[3])+len(t)]=t; s.e['filesize']=hex(len(t))[2:]; return True
         raise SystemExit('comando desconhecido: '+l)
     def run(s,L,i=0,on=True):
@@ -151,7 +151,7 @@ def roda(n,flash,card=None,falha=None):
     t,arqs=R[n]; s=Sim(flash,arqs if card is None else card,falha)
     try: s.run(t.split('\n'))
     except EOFError: pass
-    return s,next((x.decode() for k,x in s.c.items() if k.endswith('.log')),'(sem registro)').replace('\n',' | ')
+    u=getattr(s,'u',''); return s,(s.c[u].decode() if u.endswith('.log') else '(sem registro)').replace('\n',' | ')
 def diz(c,t): print(('OK   ' if c else 'ERRO ')+t); assert c
 a2=bytearray(A); a2[FIM+300000]^=1                           # os ajustes salvos mudam com o uso e nao podem atrapalhar
 b2=B[:FIM]+bytes(a2[FIM:]); outro=bytearray(A); outro[5000]^=1
@@ -168,7 +168,7 @@ s,l=roda('3_VOLTAR_FABRICA',b2); diz('result=ok' in l and s.f==a2,'voltar depois
 PASTA=lambda n:{'CARTAO_UNICO':'2_INSTALAR'}.get(n,n)
 U='CARTAO_UNICO'
 s,l=roda(U,a2); diz('modo=instalar' in l and 'result=ok' in l and s.f==b2,'cartao unico, 1a vez: instala o novo'); print('     ',l[:90])
-s2,l=roda(U,bytes(s.f),card=s.c); diz('modo=voltar_fabrica' in l and 'result=ok' in l and s2.f==a2,'cartao unico, 2a vez: volta ao de fabrica'); print('     ',l[:90])
+s2,l=roda(U,bytes(s.f),card=s.c); diz('modo=voltar_fabrica' in l and 'result=ok' in l and s2.f==a2 and b'modo=instalar' in s2.c['resultado.log'] and b'voltar' in s2.c['volta.log'],'cartao unico, 2a vez: volta ao de fabrica'); print('     ',l[:90])
 s3,l=roda(U,bytes(s2.f),card=s2.c); diz('modo=voltar_fabrica' in l and s3.f==a2,'cartao unico, 3a vez em diante: continua no de fabrica')
 s,l=roda(U,a2,falha='energia caiu'); s2,l=roda(U,bytes(s.f),card=s.c); diz(s.f!=a2 and 'voltar_fabrica' in l and 'result=ok' in l and s2.f==a2,'cartao unico, energia cai na instalacao: na proxima vez recupera o de fabrica')
 s,l=roda(U,a2,card={'novo.bin':B[INI:FIM],'fabrica.bin':b'x'*TAM}); diz(not s.w and 'usado.txt' not in s.c,'cartao unico sem volta garantida (fabrica estragado): nao instala')

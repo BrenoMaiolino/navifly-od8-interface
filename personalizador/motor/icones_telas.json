@@ -1,0 +1,1692 @@
+{
+"AuxIn:1": [
+"fig",
+"eqc",
+"s",
+255,
+1.12
+],
+"BtMusic:26": [
+"fig",
+"eqc",
+"s",
+255,
+1.12
+],
+"PlayerAudio:4": [
+"fig",
+"eqc",
+"s",
+255,
+1.12
+],
+"AuxIn:2": [
+"fig",
+"eqc",
+"n",
+255,
+1.12
+],
+"BtMusic:27": [
+"fig",
+"eqc",
+"n",
+255,
+1.12
+],
+"PlayerAudio:5": [
+"fig",
+"eqc",
+"n",
+255,
+1.12
+],
+"AuxIn:3": [
+"fig",
+"solc",
+"s",
+255,
+1.12
+],
+"AuxIn:4": [
+"fig",
+"solc",
+"n",
+255,
+1.12
+],
+"AuxIn2:1": [
+"fig",
+"eqc",
+"n",
+255,
+1.12
+],
+"AuxIn2:2": [
+"fig",
+"eqc",
+"s",
+255,
+1.12
+],
+"BtBook:1": [
+"fig",
+"chamada",
+"n",
+255,
+1.12
+],
+"BtBookSearch:1": [
+"fig",
+"chamada",
+"n",
+255,
+1.12
+],
+"BtDial:0": [
+"fig",
+"chamada",
+"n",
+255,
+1.12
+],
+"BtMusic:1": [
+"fig",
+"chamada",
+"n",
+255,
+1.12
+],
+"BtRecord:1": [
+"fig",
+"chamada",
+"n",
+255,
+1.12
+],
+"BtSetup:1": [
+"fig",
+"chamada",
+"n",
+255,
+1.12
+],
+"BtTalk:1": [
+"fig",
+"chamada",
+"n",
+255,
+1.12
+],
+"BtBook:5": [
+"fig",
+"teclado",
+"n",
+255,
+1.12
+],
+"BtMusic:5": [
+"fig",
+"teclado",
+"n",
+255,
+1.12
+],
+"BtRecord:5": [
+"fig",
+"teclado",
+"n",
+255,
+1.12
+],
+"BtSetup:5": [
+"fig",
+"teclado",
+"n",
+255,
+1.12
+],
+"BtTalk:5": [
+"fig",
+"teclado",
+"n",
+255,
+1.12
+],
+"BtBook:6": [
+"fig",
+"teclado",
+"s",
+255,
+1.12
+],
+"BtDial:5": [
+"fig",
+"teclado",
+"s",
+255,
+1.12
+],
+"BtMusic:6": [
+"fig",
+"teclado",
+"s",
+255,
+1.12
+],
+"BtRecord:6": [
+"fig",
+"teclado",
+"s",
+255,
+1.12
+],
+"BtSetup:6": [
+"fig",
+"teclado",
+"s",
+255,
+1.12
+],
+"BtBook:7": [
+"fig",
+"contatos",
+"s",
+255,
+1.12
+],
+"BtDial:7": [
+"fig",
+"contatos",
+"s",
+255,
+1.12
+],
+"BtMusic:8": [
+"fig",
+"contatos",
+"s",
+255,
+1.12
+],
+"BtRecord:8": [
+"fig",
+"contatos",
+"s",
+255,
+1.12
+],
+"BtSetup:8": [
+"fig",
+"contatos",
+"s",
+255,
+1.12
+],
+"BtDial:6": [
+"fig",
+"contatos",
+"n",
+255,
+1.12
+],
+"BtMusic:7": [
+"fig",
+"contatos",
+"n",
+255,
+1.12
+],
+"BtRecord:7": [
+"fig",
+"contatos",
+"n",
+255,
+1.12
+],
+"BtSetup:7": [
+"fig",
+"contatos",
+"n",
+255,
+1.12
+],
+"BtTalk:6": [
+"fig",
+"contatos",
+"n",
+255,
+1.12
+],
+"BtBook:8": [
+"fig",
+"registro",
+"n",
+255,
+1.12
+],
+"BtDial:8": [
+"fig",
+"registro",
+"n",
+255,
+1.12
+],
+"BtMusic:9": [
+"fig",
+"registro",
+"n",
+255,
+1.12
+],
+"BtSetup:9": [
+"fig",
+"registro",
+"n",
+255,
+1.12
+],
+"BtTalk:7": [
+"fig",
+"registro",
+"n",
+255,
+1.12
+],
+"BtBook:9": [
+"fig",
+"registro",
+"s",
+255,
+1.12
+],
+"BtDial:9": [
+"fig",
+"registro",
+"s",
+255,
+1.12
+],
+"BtMusic:10": [
+"fig",
+"registro",
+"s",
+255,
+1.12
+],
+"BtRecord:9": [
+"fig",
+"registro",
+"s",
+255,
+1.12
+],
+"BtSetup:10": [
+"fig",
+"registro",
+"s",
+255,
+1.12
+],
+"BtBook:10": [
+"fig",
+"nota",
+"n",
+255,
+1.12
+],
+"BtDial:10": [
+"fig",
+"nota",
+"n",
+255,
+1.12
+],
+"BtRecord:10": [
+"fig",
+"nota",
+"n",
+255,
+1.12
+],
+"BtSetup:11": [
+"fig",
+"nota",
+"n",
+255,
+1.12
+],
+"BtTalk:8": [
+"fig",
+"nota",
+"n",
+255,
+1.12
+],
+"BtBook:11": [
+"fig",
+"nota",
+"s",
+255,
+1.12
+],
+"BtDial:11": [
+"fig",
+"nota",
+"s",
+255,
+1.12
+],
+"BtMusic:11": [
+"fig",
+"nota",
+"s",
+255,
+1.12
+],
+"BtRecord:11": [
+"fig",
+"nota",
+"s",
+255,
+1.12
+],
+"BtSetup:12": [
+"fig",
+"nota",
+"s",
+255,
+1.12
+],
+"BtBook:12": [
+"fig",
+"engrenagem",
+"n",
+255,
+1.12
+],
+"BtDial:12": [
+"fig",
+"engrenagem",
+"n",
+255,
+1.12
+],
+"BtMusic:12": [
+"fig",
+"engrenagem",
+"n",
+255,
+1.12
+],
+"BtRecord:12": [
+"fig",
+"engrenagem",
+"n",
+255,
+1.12
+],
+"BtTalk:9": [
+"fig",
+"engrenagem",
+"n",
+255,
+1.12
+],
+"BtBook:13": [
+"fig",
+"engrenagem",
+"s",
+255,
+1.12
+],
+"BtDial:13": [
+"fig",
+"engrenagem",
+"s",
+255,
+1.12
+],
+"BtMusic:13": [
+"fig",
+"engrenagem",
+"s",
+255,
+1.12
+],
+"BtRecord:13": [
+"fig",
+"engrenagem",
+"s",
+255,
+1.12
+],
+"BtSetup:13": [
+"fig",
+"engrenagem",
+"s",
+255,
+1.12
+],
+"BtBook:15": [
+"fig",
+"busca",
+"n",
+255,
+1.12
+],
+"BtBook:16": [
+"fig",
+"baixar",
+"n",
+255,
+1.12
+],
+"BtBookSearch:16": [
+"fig",
+"apagar",
+"n",
+255,
+1.12
+],
+"BtBookSearch:17": [
+"fig",
+"apagar",
+"s",
+255,
+1.12
+],
+"BtDial:15": [
+"fig",
+"apagar",
+"n",
+255,
+1.12
+],
+"BtTalk:11": [
+"fig",
+"apagar",
+"n",
+255,
+1.12
+],
+"BtDial:16": [
+"fig",
+"apagar",
+"s",
+255,
+1.12
+],
+"BtTalk:12": [
+"fig",
+"apagar",
+"s",
+255,
+1.12
+],
+"BtDial:44": [
+"fig",
+"atender",
+"v",
+255,
+1.12
+],
+"BtTalk:40": [
+"fig",
+"atender",
+"v",
+255,
+1.12
+],
+"BtDial:46": [
+"fig",
+"desligar",
+"r",
+255,
+1.12
+],
+"BtTalk:42": [
+"fig",
+"desligar",
+"r",
+255,
+1.12
+],
+"BtMusic:15": [
+"fig",
+"ant",
+"n",
+255,
+1.12
+],
+"BtMusic:16": [
+"fig",
+"ant",
+"s",
+255,
+1.12
+],
+"BtMusic:19": [
+"fig",
+"play",
+"n",
+255,
+1.12
+],
+"BtMusic:20": [
+"fig",
+"pausa",
+"n",
+255,
+1.12
+],
+"BtMusic:21": [
+"fig",
+"prox",
+"n",
+255,
+1.12
+],
+"BtMusic:22": [
+"fig",
+"prox",
+"s",
+255,
+1.12
+],
+"BtMusic:23": [
+"fig",
+"nota",
+"n",
+255,
+1.12
+],
+"BtMusic:24": [
+"fig",
+"pessoa",
+"n",
+255,
+1.12
+],
+"BtMusic:25": [
+"fig",
+"disco",
+"n",
+255,
+1.12
+],
+"BtRecord:15": [
+"fig",
+"recebida",
+"n",
+255,
+1.12
+],
+"BtRecord:16": [
+"fig",
+"recebida",
+"s",
+255,
+1.12
+],
+"BtRecord:17": [
+"fig",
+"feita",
+"n",
+255,
+1.12
+],
+"BtRecord:18": [
+"fig",
+"feita",
+"s",
+255,
+1.12
+],
+"BtRecord:19": [
+"fig",
+"perdida",
+"n",
+255,
+1.12
+],
+"BtRecord:20": [
+"fig",
+"perdida",
+"s",
+255,
+1.12
+],
+"BtRecord:23": [
+"fig",
+"recebida",
+"n",
+255,
+1.12
+],
+"BtRecord:24": [
+"fig",
+"perdida",
+"n",
+255,
+1.12
+],
+"BtRecord:25": [
+"fig",
+"feita",
+"n",
+255,
+1.12
+],
+"BtSetup:15": [
+"fig",
+"semelo",
+"n",
+255,
+1.12
+],
+"BtSetup:16": [
+"fig",
+"semelo",
+"s",
+255,
+1.12
+],
+"BtSetup:17": [
+"fig",
+"elo",
+"n",
+255,
+1.12
+],
+"BtSetup:18": [
+"fig",
+"elo",
+"s",
+255,
+1.12
+],
+"BtTalk:38": [
+"fig",
+"fone",
+"n",
+255,
+1.12
+],
+"BtTalk:39": [
+"fig",
+"fone",
+"s",
+255,
+1.12
+],
+"PlayerAudio:1": [
+"fig",
+"nota",
+"n",
+255,
+1.12
+],
+"PlayerAudio:2": [
+"fig",
+"pessoa",
+"n",
+255,
+1.12
+],
+"PlayerAudio:3": [
+"fig",
+"disco",
+"n",
+255,
+1.12
+],
+"PlayerAudio:8": [
+"fig",
+"ant",
+"n",
+255,
+1.5
+],
+"PlayerVideo:3": [
+"fig",
+"ant",
+"n",
+255,
+1.5
+],
+"PlayerAudio:9": [
+"fig",
+"pausa",
+"n",
+255,
+1.5
+],
+"PlayerVideo:4": [
+"fig",
+"pausa",
+"n",
+255,
+1.5
+],
+"PlayerAudio:10": [
+"fig",
+"play",
+"n",
+255,
+1.5
+],
+"PlayerVideo:5": [
+"fig",
+"play",
+"n",
+255,
+1.5
+],
+"PlayerAudio:11": [
+"fig",
+"prox",
+"n",
+255,
+1.5
+],
+"PlayerVideo:6": [
+"fig",
+"prox",
+"n",
+255,
+1.5
+],
+"PlayerAudio:12": [
+"fig",
+"repetir1",
+"n",
+255,
+1.5
+],
+"PlayerVideo:7": [
+"fig",
+"repetir1",
+"n",
+255,
+1.5
+],
+"PlayerAudio:13": [
+"fig",
+"umavez",
+"n",
+255,
+1.5
+],
+"PlayerVideo:8": [
+"fig",
+"umavez",
+"n",
+255,
+1.5
+],
+"PlayerAudio:14": [
+"fig",
+"repetir",
+"n",
+255,
+1.5
+],
+"PlayerVideo:9": [
+"fig",
+"repetir",
+"n",
+255,
+1.5
+],
+"PlayerAudio:15": [
+"fig",
+"semrepetir",
+"n",
+255,
+1.5
+],
+"PlayerVideo:10": [
+"fig",
+"semrepetir",
+"n",
+255,
+1.5
+],
+"PlayerAudio:16": [
+"fig",
+"semaleatorio",
+"n",
+255,
+1.5
+],
+"PlayerAudio:17": [
+"fig",
+"aleatorio",
+"n",
+255,
+1.5
+],
+"PlayerAudio:18": [
+"fig",
+"lista",
+"n",
+255,
+1.5
+],
+"PlayerVideo:11": [
+"fig",
+"lista",
+"n",
+255,
+1.5
+],
+"PlayerList:1": [
+"fig",
+"nota",
+"n",
+255,
+1.12
+],
+"PlayerList:2": [
+"fig",
+"nota",
+"s",
+255,
+1.12
+],
+"PlayerList:3": [
+"fig",
+"video",
+"n",
+255,
+1.12
+],
+"PlayerList:4": [
+"fig",
+"video",
+"s",
+255,
+1.12
+],
+"PlayerList:5": [
+"fig",
+"foto",
+"n",
+255,
+1.12
+],
+"PlayerList:6": [
+"fig",
+"foto",
+"s",
+255,
+1.12
+],
+"PlayerList:10": [
+"fig",
+"pasta",
+"n",
+255,
+1.12
+],
+"PlayerList:12": [
+"fig",
+"nota",
+"n",
+255,
+1.12
+],
+"PlayerList:13": [
+"fig",
+"video",
+"n",
+255,
+1.12
+],
+"PlayerList:14": [
+"fig",
+"foto",
+"n",
+255,
+1.12
+],
+"PlayerPhoto:4": [
+"fig",
+"avanca",
+"n",
+255,
+1.5
+],
+"PlayerPhoto:5": [
+"fig",
+"avanca",
+"s",
+255,
+1.5
+],
+"PlayerPhoto:6": [
+"fig",
+"volta",
+"n",
+255,
+1.5
+],
+"PlayerPhoto:7": [
+"fig",
+"volta",
+"s",
+255,
+1.5
+],
+"PlayerPhoto:8": [
+"fig",
+"play",
+"n",
+255,
+1.5
+],
+"PlayerPhoto:9": [
+"fig",
+"pausa",
+"n",
+255,
+1.5
+],
+"PlayerPhoto:10": [
+"fig",
+"zoommenos",
+"n",
+255,
+1.5
+],
+"PlayerPhoto:11": [
+"fig",
+"zoommenos",
+"s",
+255,
+1.5
+],
+"PlayerPhoto:12": [
+"fig",
+"zoommais",
+"n",
+255,
+1.5
+],
+"PlayerPhoto:13": [
+"fig",
+"zoommais",
+"s",
+255,
+1.5
+],
+"PlayerPhoto:14": [
+"fig",
+"girar",
+"n",
+255,
+1.5
+],
+"PlayerPhoto:15": [
+"fig",
+"girar",
+"s",
+255,
+1.5
+],
+"PlayerPhoto:16": [
+"fig",
+"lista",
+"n",
+255,
+1.5
+],
+"PlayerPhoto:17": [
+"fig",
+"lista",
+"s",
+255,
+1.5
+],
+"PlayerVideo:12": [
+"fig",
+"legenda",
+"n",
+255,
+1.5
+],
+"SetupMenu:3": [
+"fig",
+"chave",
+"n",
+255,
+1.12
+],
+"SetupMenu:4": [
+"fig",
+"radio",
+"n",
+255,
+1.12
+],
+"SetupMenu:5": [
+"fig",
+"volante",
+"n",
+255,
+1.12
+],
+"SetupMenu:6": [
+"fig",
+"fabrica",
+"n",
+255,
+1.12
+],
+"SetupMenu:7": [
+"fig",
+"caixasom",
+"n",
+255,
+1.12
+],
+"SetupMenu:8": [
+"fig",
+"sol",
+"n",
+255,
+1.12
+],
+"SetupMenu:9": [
+"fig",
+"foto",
+"n",
+255,
+1.12
+],
+"SetupMenu:10": [
+"fig",
+"monitor",
+"n",
+255,
+1.12
+],
+"SetupMenu:11": [
+"fig",
+"globo",
+"n",
+255,
+1.12
+],
+"SetupMenu:12": [
+"fig",
+"rel",
+"n",
+255,
+1.12
+],
+"SetupPassword:3": [
+"fig",
+"apagar",
+"n",
+255,
+1.12
+],
+"BtDial:45": [
+"fig",
+"atender",
+"v",
+90,
+1.12
+],
+"BtTalk:41": [
+"fig",
+"atender",
+"v",
+90,
+1.12
+],
+"BtDial:47": [
+"fig",
+"desligar",
+"r",
+90,
+1.12
+],
+"BtTalk:43": [
+"fig",
+"desligar",
+"r",
+90,
+1.12
+],
+"BtDial:18": [
+"num",
+"1",
+0
+],
+"BtTalk:14": [
+"num",
+"1",
+0
+],
+"BtDial:19": [
+"num",
+"1",
+1
+],
+"BtTalk:15": [
+"num",
+"1",
+1
+],
+"BtDial:20": [
+"num",
+"2",
+0
+],
+"BtTalk:16": [
+"num",
+"2",
+0
+],
+"BtDial:21": [
+"num",
+"2",
+1
+],
+"BtTalk:17": [
+"num",
+"2",
+1
+],
+"BtDial:22": [
+"num",
+"3",
+0
+],
+"BtTalk:18": [
+"num",
+"3",
+0
+],
+"BtDial:23": [
+"num",
+"3",
+1
+],
+"BtTalk:19": [
+"num",
+"3",
+1
+],
+"BtDial:24": [
+"num",
+"4",
+0
+],
+"BtTalk:20": [
+"num",
+"4",
+0
+],
+"BtDial:25": [
+"num",
+"4",
+1
+],
+"BtTalk:21": [
+"num",
+"4",
+1
+],
+"BtDial:26": [
+"num",
+"5",
+0
+],
+"BtTalk:22": [
+"num",
+"5",
+0
+],
+"BtDial:27": [
+"num",
+"5",
+1
+],
+"BtTalk:23": [
+"num",
+"5",
+1
+],
+"BtDial:28": [
+"num",
+"6",
+0
+],
+"BtTalk:24": [
+"num",
+"6",
+0
+],
+"BtDial:29": [
+"num",
+"6",
+1
+],
+"BtTalk:25": [
+"num",
+"6",
+1
+],
+"BtDial:30": [
+"num",
+"7",
+0
+],
+"BtTalk:26": [
+"num",
+"7",
+0
+],
+"BtDial:31": [
+"num",
+"7",
+1
+],
+"BtTalk:27": [
+"num",
+"7",
+1
+],
+"BtDial:32": [
+"num",
+"8",
+0
+],
+"BtTalk:28": [
+"num",
+"8",
+0
+],
+"BtDial:33": [
+"num",
+"8",
+1
+],
+"BtTalk:29": [
+"num",
+"8",
+1
+],
+"BtDial:34": [
+"num",
+"9",
+0
+],
+"BtTalk:30": [
+"num",
+"9",
+0
+],
+"BtDial:35": [
+"num",
+"9",
+1
+],
+"BtTalk:31": [
+"num",
+"9",
+1
+],
+"BtDial:36": [
+"num",
+"*",
+0
+],
+"BtTalk:32": [
+"num",
+"*",
+0
+],
+"BtDial:37": [
+"num",
+"*",
+1
+],
+"BtTalk:33": [
+"num",
+"*",
+1
+],
+"BtDial:38": [
+"num",
+"0",
+0
+],
+"BtTalk:34": [
+"num",
+"0",
+0
+],
+"BtDial:39": [
+"num",
+"0",
+1
+],
+"BtTalk:35": [
+"num",
+"0",
+1
+],
+"BtDial:40": [
+"num",
+"#",
+0
+],
+"BtTalk:36": [
+"num",
+"#",
+0
+],
+"BtDial:41": [
+"num",
+"#",
+1
+],
+"BtTalk:37": [
+"num",
+"#",
+1
+],
+"BtDial:42": [
+"num",
+"+",
+0
+],
+"BtDial:43": [
+"num",
+"+",
+1
+],
+"BtMusic:17": [
+"anel",
+"n"
+],
+"BtMusic:18": [
+"anel",
+"s"
+],
+"BtBook:2": [
+"tecla",
+0,
+"voltar"
+],
+"BtBookSearch:2": [
+"tecla",
+0,
+"voltar"
+],
+"BtDial:1": [
+"tecla",
+0,
+"voltar"
+],
+"BtMusic:2": [
+"tecla",
+0,
+"voltar"
+],
+"BtRecord:2": [
+"tecla",
+0,
+"voltar"
+],
+"BtSetup:2": [
+"tecla",
+0,
+"voltar"
+],
+"BtTalk:2": [
+"tecla",
+0,
+"voltar"
+],
+"BtBook:3": [
+"tecla",
+1,
+"voltar"
+],
+"BtBookSearch:3": [
+"tecla",
+1,
+"voltar"
+],
+"BtDial:2": [
+"tecla",
+1,
+"voltar"
+],
+"BtMusic:3": [
+"tecla",
+1,
+"voltar"
+],
+"BtRecord:3": [
+"tecla",
+1,
+"voltar"
+],
+"BtSetup:3": [
+"tecla",
+1,
+"voltar"
+],
+"BtTalk:3": [
+"tecla",
+1,
+"voltar"
+],
+"BtBookSearch:11": [
+"tecla",
+0
+],
+"BtBookSearch:12": [
+"tecla",
+1
+],
+"BtBookSearch:13": [
+"tecla",
+0
+],
+"BtBookSearch:14": [
+"tecla",
+1
+],
+"PlayerAudio:7": [
+"toque"
+],
+"PlayerVideo:2": [
+"toque"
+],
+"BtMusic:14": [
+"vinil"
+],
+"PlayerAudio:0": [
+"vinil"
+],
+"MainLink:0": [
+"bloco",
+"telas",
+1
+],
+"MainLink_CPAAWM:0": [
+"bloco",
+"telas",
+1
+],
+"MainLink:1": [
+"bloco",
+"telas",
+0
+],
+"MainLink_CPAAWM:1": [
+"bloco",
+"telas",
+0
+],
+"MainLink:2": [
+"bloco",
+"carplay",
+1
+],
+"MainLink_CPAAWM:2": [
+"bloco",
+"carplay",
+1
+],
+"MainLink:3": [
+"bloco",
+"carplay",
+0
+],
+"MainLink_CPAAWM:3": [
+"bloco",
+"carplay",
+0
+],
+"MainLink:4": [
+"bloco",
+"auto",
+1
+],
+"MainLink_CPAAWM:4": [
+"bloco",
+"auto",
+1
+],
+"MainLink:5": [
+"bloco",
+"auto",
+0
+],
+"MainLink_CPAAWM:5": [
+"bloco",
+"auto",
+0
+],
+"MainLink:6": [
+"bloco",
+"telas",
+1
+],
+"MainLink_CPAAWM:6": [
+"bloco",
+"telas",
+1
+],
+"MainLink:7": [
+"bloco",
+"telas",
+0
+],
+"MainLink_CPAAWM:7": [
+"bloco",
+"telas",
+0
+],
+"MainLink_CPAAWM:11": [
+"bloco",
+"airplay",
+1
+],
+"MainLink_CPAAWM:12": [
+"bloco",
+"airplay",
+0
+],
+"MainLink_CPAAWM:13": [
+"bloco",
+"airplay",
+1
+],
+"MainLink_CPAAWM:14": [
+"bloco",
+"airplay",
+0
+],
+"Phonelink:0": [
+"cel",
+"androide",
+"usb",
+0
+],
+"Phonelink:1": [
+"cel",
+"androide",
+"usb",
+1
+],
+"Phonelink:2": [
+"cel",
+"androide",
+"wifi",
+0
+],
+"Phonelink:3": [
+"cel",
+"androide",
+"wifi",
+1
+],
+"Phonelink:4": [
+"cel",
+"auto",
+"usb",
+0
+],
+"Phonelink:5": [
+"cel",
+"auto",
+"usb",
+1
+],
+"Phonelink:6": [
+"cel",
+"maca",
+"usb",
+0
+],
+"Phonelink:7": [
+"cel",
+"maca",
+"usb",
+1
+],
+"Phonelink:8": [
+"cel",
+"maca",
+"wifi",
+0
+],
+"Phonelink:9": [
+"cel",
+"maca",
+"wifi",
+1
+],
+"Phonelink:10": [
+"cel",
+"carplay",
+"usb",
+0
+],
+"Phonelink:11": [
+"cel",
+"carplay",
+"usb",
+1
+]
+}
