@@ -1,0 +1,10 @@
+# copias do radio levam a chave do CarPlay e dados pessoais: nunca publicar
+*.bin
+*.img
+*.img.xz
+*.log
+saida/
+__pycache__/
+._*
+.DS_Store
+.venv/

@@ -1,0 +1,17 @@
+{
+  "clio_laranja":  {"marca": "renault",    "nome": "Clio Campus", "cor": "255,122,26"},
+  "clio_amarelo":  {"marca": "renault",    "nome": "Clio Campus", "cor": "222,170,0"},
+  "clio_vermelho": {"marca": "renault",    "nome": "Clio Campus", "cor": "225,38,42"},
+  "clio_azul":     {"marca": "renault",    "nome": "Clio Campus", "cor": "24,118,240"},
+  "clio_verde":    {"marca": "renault",    "nome": "Clio Campus", "cor": "30,150,80"},
+  "clio_roxo":     {"marca": "renault",    "nome": "Clio Campus", "cor": "130,74,222"},
+  "clio_rosa":     {"marca": "renault",    "nome": "Clio Campus", "cor": "222,56,126"},
+  "volkswagen":    {"marca": "volkswagen", "nome": "Volkswagen",  "cor": "20,120,240"},
+  "fiat":          {"marca": "fiat",       "nome": "Fiat",        "cor": "178,24,52"},
+  "chevrolet":     {"marca": "chevrolet",  "nome": "Chevrolet",   "cor": "212,146,20"},
+  "ford":          {"marca": "ford",       "nome": "Ford",        "cor": "44,84,205"},
+  "toyota":        {"marca": "toyota",     "nome": "Toyota",      "cor": "230,36,40"},
+  "honda":         {"marca": "honda",      "nome": "Honda",       "cor": "128,142,164"},
+  "hyundai":       {"marca": "hyundai",    "nome": "Hyundai",     "cor": "0,150,165"},
+  "jeep":          {"marca": "jeep",       "nome": "Jeep",        "cor": "92,140,52"}
+}
